@@ -1,0 +1,14 @@
+# ROS build artifacts
+build/
+devel/
+logs/
+.catkin_workspace
+*.pyc
+__pycache__/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
